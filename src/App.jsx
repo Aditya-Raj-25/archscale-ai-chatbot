@@ -102,9 +102,6 @@ function App() {
   return (
     <div className="app-container">
       <header className="header">
-        <div className="header-icon">
-          <Sparkles size={24} />
-        </div>
         <div className="header-text">
           <h1>ArchScale AI</h1>
           <p>Your Design Studio Growth Partner</p>
